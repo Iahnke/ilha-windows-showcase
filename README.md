@@ -1,4 +1,4 @@
-# Ilha do Windows
+# Ilha
 
 **A macOS/GNOME-style top bar and dynamic island for Windows, with a full theme engine.**
 
